@@ -3,7 +3,7 @@
    Inspired by Ying Xiao's homepage design
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,300;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap');
 
 /* ---------- CSS Variables ---------- */
 :root {
@@ -740,7 +740,13 @@ hr.unseen-section-divider { border: none; margin: 0 0 var(--section-gap); }
   padding: 0;
   margin-bottom: calc(.45rem - 5px);
 }
-.pub-desc { font-size: .91rem; color: #444; line-height: 1.58; }
+.pub-desc {
+  font-size: .91rem;
+  color: #444;
+  line-height: 1.58;
+  text-wrap: balance;
+}
+.pub-desc strong { color: #000; font-weight: 700; }
 .pub-award { font-size: .82rem; color: var(--award-color); font-weight: 600; }
 .pub-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .pub-link {
